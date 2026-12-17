@@ -249,8 +249,6 @@ The process for becoming an Affiliated Software Project is:
 3. The ZSC decides on affiliation as a Project-Level Decision (see below).
 4. Once affiliation is approved, a pull request adds the project to the
    registry on the Zarr website.
-   Because the decision has already been made, approval from a single ZSC
-   member is sufficient to merge it.
 
 Removing a project from the registry is likewise a Project-Level Decision
 of the ZSC.
@@ -284,6 +282,9 @@ as follows:
 * If there are any disagreements within the initial two week voting period, a
   further two weeks is allowed to try and reach consensus.
 * If after 4 weeks there is no consensus, the majority vote becomes the decision.
+
+Once a Project-Level Decision has been made, approval from a single ZSC member
+is sufficient to merge any pull request that implements it.
 
 ## Specification Decisions
 
