@@ -103,9 +103,9 @@ increased in the future. The current steering council consists of
 
 * [Ryan Abernathey](https://github.com/rabernat)
 
-* [John Kirkham](https://github.com/jakirkham)
+* [Max Jones](https://github.com/maxrjones)
 
-* [Alistair Miles](https://github.com/alimanfoo)
+* [John Kirkham](https://github.com/jakirkham)
 
 * [Josh Moore](https://github.com/joshmoore)
 
@@ -143,6 +143,10 @@ Emeritus members:
 
 Emeritus status is a recognition of past service and does not carry any of
 the responsibilities or authority of active ZSC membership described above.
+
+The current emeritus members of the steering council are
+
+* [Alistair Miles](https://github.com/alimanfoo)
 
 ## Tier 2: The Zarr Specification — Zarr Format Working Group
 
