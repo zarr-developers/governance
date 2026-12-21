@@ -5,6 +5,6 @@ contact_links:
   url: https://github.com/orgs/zarr-developers/discussions
   about: |
     Please ask general "how do I ... ?" questions here
-- name: '💬 zarr @ gitter'
-  url: https://gitter.im/zarr-developers/community
-  about: Chat with devs
+- name: '💬 zarr @ Zulip'
+  url: https://ossci.zulipchat.com/
+  about: Chat with community
