@@ -94,9 +94,9 @@ important to ensure our APIs are stable.
 4. **Documentation and tutorials:** All new methods should have appropriate doc
 strings following [PEP257](https://www.python.org/dev/peps/pep-0257/) and the
 [NumPy documentation guide](https://docs.scipy.org/doc/numpy/docs/howto_document.html).
-For any major new features, accompanying changes should be made to our
-[tutorials repository](https://github.com/zarr-developers/zarr-developers-tutorials), that not only
-illustrates the new feature, but explains it.
+For any major new features, accompanying changes should be made to the
+project's documentation (e.g. user guide or tutorial pages) that not only
+illustrate the new feature, but explain it.
 
 5. **Implementations and algorithms:** You should understand the code being modified
 or added before approving it.  (See [Merge Only Changes You Understand](#merge-only-changes-you-understand)
